@@ -49,7 +49,7 @@ Current work also includes a custom FDE training programme for a global analytic
 
 ## Our perspective
 
-- **[Is FDE a Bubble?](https://anjor.xyz/writing/2026/07/08/fde-bubble/)** — the title is spreading faster than the reasoning behind it.
+- **[Is FDE a Bubble?](https://anjor.xyz/writing/2026/07/08/is-fde-a-bubble/)** — the title is spreading faster than the reasoning behind it.
 - **[The FDE Fork: Platform or Outcomes](https://anjor.xyz/writing/2026/05/19/the-fde-fork-platform-or-outcomes/)** — two coherent models, and why companies need to pick deliberately.
 - **[If LEGO Had Forward Deployed Engineers](https://anjor.xyz/writing/2026/05/10/if-lego-had-forward-deployed-engineers/)** — what distinguishes an FDE from a very good consultant.
 
